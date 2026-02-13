@@ -68,6 +68,8 @@ while(command.lower() != "exit"):
         killTasks(data)
     elif(command =="print"):
         printJson()
+    elif(command.lower()=='exit'):
+        break
     else:
         print("invalid command! Please try again")
     
