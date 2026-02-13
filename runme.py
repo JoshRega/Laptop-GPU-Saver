@@ -39,12 +39,12 @@ def killTasks(data):
     else:
         for task in data:
             print(f"Killing: {task}")
-            os.system(f"taskkill /F /IM {task}")
+            os.system(f'taskkill /F /IM "{task}"')
 def printJson():
     with open('var.json','r')as f:
       data = json.load(f)
       if not data:
-          print("Nothing yet, please add tasks through the 'A' command")
+          print("Nothing yet, please add tasks through the 'Add' command")
       else:
           for x in data:
               print(x)
